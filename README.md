@@ -178,7 +178,6 @@ src/model/function.js     male infertility, erectile dysfunction
 src/i18n.js               Spanish + English strings, self-test questions
 src/ui.js                 DOM, playback, views, deep links, window.__sim hook
 src/schematic.js          SVG genital diagram and context panels
-src/charts.js             dependency-free SVG charts
 src/styles.css
 tests/model.test.js       classifications, mechanisms and every preset
 tests/i18n.test.js        every string the model can emit exists in both languages; diagrams render
@@ -230,3 +229,8 @@ The tests check every simulation in both arms (finite, bounded values; extremes 
 ## Licence
 
 MIT © 2026 Feras Elhissi. See [LICENSE](LICENSE).
+
+## Changes (November 2026)
+
+- Playback runs at half the previous speed so each step can be followed.
+- The evolution-over-time charts (untreated vs treated curves) were removed. The page's own disease information now sits in their place.
