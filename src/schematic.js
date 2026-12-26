@@ -76,6 +76,8 @@ function testisSvg(d, T, parts, labels) {
     // epididymis behind (posterior = left)
     parts.push(`<path class="epididymis${t.inflamed ? ' inflamed' : ''}" d="M${f1(cx - rx * 0.6)} ${f1(cy - ry * 0.95)} q${f1(-rx * (t.inflamed ? 1.2 : 0.75))} ${f1(ry * 0.9)} ${f1(-rx * 0.1)} ${f1(ry * 1.9)}" stroke-width="${f1((t.inflamed ? 13 : 8) * sc)}"/>`);
     parts.push(`<ellipse class="testis" cx="${f1(cx)}" cy="${f1(cy)}" rx="${f1(rx)}" ry="${f1(ry)}"/>`);
+    // septa converge on the mediastinum testis
+    parts.push(`<path class="septa" d="${[-0.8, -0.45, -0.1, 0.25, 0.6, 0.85].map((k) => `M${f1(cx - rx * 0.72)} ${f1(cy + ry * k * 0.3)}Q${f1(cx)} ${f1(cy + ry * k * 0.75)} ${f1(cx + rx * 0.86 * Math.sqrt(1 - k * k * 0.9))} ${f1(cy + ry * k * 0.88)}`).join('')}"/>`);
     if (torsion || t.isch > 0) parts.push(`<ellipse class="isch" cx="${f1(cx)}" cy="${f1(cy)}" rx="${f1(rx)}" ry="${f1(ry)}" opacity="${f1(clamp((torsion ? torsion.isch : t.isch) * 0.9, 0, 0.9))}"/>`);
     if (t.tumour) {
       const r = clamp(t.tumour.size * 4.2 * sc, 3, rx * 0.95);

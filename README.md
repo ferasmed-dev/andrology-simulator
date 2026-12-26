@@ -226,6 +226,14 @@ The tests check every simulation in both arms (finite, bounded values; extremes 
 - Salonia A, et al. EAU guidelines on sexual and reproductive health: male hypogonadism, erectile dysfunction and infertility. Eur Urol. 2021;80:333–57.
 - Kroese ACJ, et al. Surgery or embolization for varicoceles in subfertile men. Cochrane Database Syst Rev. 2012;10:CD000479.
 
+## References and drawings
+
+Circled numbers in the page open the source of a fact.
+
+- Mohamed MA et al. Testicular salvageability and its predictors among patients with testicular torsion in a resource limited setting. *BMC Surg*, 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10441739/
+
+Drawings are original vector work; no figure was copied or traced. The model and its values did not change with the redesign.
+
 ## Licence
 
 MIT © 2026 Feras Elhissi. See [LICENSE](LICENSE).
